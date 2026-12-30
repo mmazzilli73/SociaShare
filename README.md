@@ -2,7 +2,7 @@
 
 **Free peer-to-peer shared folders with per-project transport, end-to-end encryption, relay or BitTorrent rendezvous plus direct UDP.**
 
-Website: [www.inforoma.it/sociashare](https://www.inforoma.it/sociashare/) (the future sociashare.com will redirect there)
+Website: [sociashare.com](https://sociashare.com)
 
 > **Status: private beta.** SociaShare is in early development and is currently available only as a private beta. There is **no public download** yet. This repository is the public home of the project documentation and discussion.
 
@@ -41,7 +41,7 @@ Each project can carry its own color identity, so shared folders are easy to rec
 
 ## Availability
 
-SociaShare is in **private beta** on macOS. There is no public download at this time. If you are interested in the beta or in the project, please get in touch through [GitHub Discussions](https://github.com/mmazzilli73/SociaShare/discussions) or visit the [project website](https://www.inforoma.it/sociashare/).
+SociaShare is in **private beta** on macOS. There is no public download at this time. If you are interested in the beta or in the project, please get in touch through [GitHub Discussions](https://github.com/mmazzilli73/SociaShare/discussions) or visit the [project website](https://sociashare.com).
 
 ## Relay server
 
@@ -56,9 +56,30 @@ An optional relay server helps peers connect when direct UDP is blocked by NAT o
 - [ ] Self-hostable relay server
 - [ ] Windows version
 
+## Related projects
+
+SociaShare sits in the same broad peer-to-peer space as projects such as:
+
+- [libtorrent](https://github.com/arvidn/libtorrent) - a feature-complete BitTorrent implementation.
+- [WebTorrent](https://github.com/webtorrent/webtorrent) - a streaming torrent client for the browser and Node.js.
+- [Syncthing](https://github.com/syncthing/syncthing) - open-source continuous file synchronization between devices.
+
+SociaShare is an independent project and is not affiliated with or endorsed by any of them. Unlike a public torrent swarm, SociaShare does not broadcast shared folders or content: when BitTorrent DHT is used, it is only as a rendezvous mechanism to help invited peers in a project find each other. File exchange stays between project members, with end-to-end encryption, direct UDP preferred, and a relay only as a fallback.
+
+## Beta testers and collaborators
+
+SociaShare is currently in **private beta** on macOS, with **no public download**. We would especially welcome beta testers and collaborators with experience in:
+
+- porting macOS apps to Windows;
+- NAT traversal, UDP, and port configuration;
+- BitTorrent DHT;
+- testing across varied home networks (different routers, ISPs, and NAT setups).
+
+If you would like to help test or contribute, please introduce yourself via [GitHub Discussions](https://github.com/mmazzilli73/SociaShare/discussions). Please do not expect a public download link: access to the private beta is arranged through discussion with the project.
+
 ## Contact
 
-Please use [GitHub Discussions](https://github.com/mmazzilli73/SociaShare/discussions) for questions, ideas, and beta interest. Project website: [https://www.inforoma.it/sociashare/](https://www.inforoma.it/sociashare/) (the future sociashare.com will redirect there).
+Please use [GitHub Discussions](https://github.com/mmazzilli73/SociaShare/discussions) for questions, ideas, and beta interest. Project website: [https://sociashare.com](https://sociashare.com).
 
 ## Contributing
 
@@ -66,7 +87,7 @@ Issues and discussions are welcome. Please use the issue templates for bug repor
 
 ## License
 
-The license is **to be decided**: AGPL and GPL are the candidates under consideration. No final license has been chosen yet, so please do not assume reuse rights until a `LICENSE` file is published in this repository.
+The license is **to be decided**: AGPL and GPL are the candidates under consideration. No final license has been chosen yet, so please do not assume reuse rights until a `LICENSE` file is published in this repository beyond what the repository explicitly grants.
 
 ## Credits
 
