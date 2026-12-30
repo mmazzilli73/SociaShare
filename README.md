@@ -2,7 +2,9 @@
 
 **Free peer-to-peer shared folders with per-project transport, end-to-end encryption, relay or BitTorrent rendezvous plus direct UDP.**
 
-> Status: early development. This repository is the public home of the project; releases and documentation will grow here.
+Website: [www.inforoma.it/sociashare](https://www.inforoma.it/sociashare/) (the future sociashare.com will redirect there)
+
+> **Status: private beta.** SociaShare is in early development and is currently available only as a private beta. There is **no public download** yet. This repository is the public home of the project documentation and discussion.
 
 ## Vision
 
@@ -37,13 +39,9 @@ SociaShare is built on an end-to-end encryption model: shared content is encrypt
 
 Each project can carry its own color identity, so shared folders are easy to recognize at a glance in the app. Color is part of the project's identity - a quick visual signal for which group, client, or topic a folder belongs to - alongside its name and members.
 
-## Install (macOS)
+## Availability
 
-SociaShare for Mac is distributed as a DMG:
-
-1. Download the SociaShare DMG from this repository's Releases page (when a release is published).
-2. Open the DMG and drag SociaShare into your Applications folder.
-3. Launch SociaShare and create or join your first shared project folder.
+SociaShare is in **private beta** on macOS. There is no public download at this time. If you are interested in the beta or in the project, please get in touch through [GitHub Discussions](https://github.com/mmazzilli73/SociaShare/discussions) or visit the [project website](https://www.inforoma.it/sociashare/).
 
 ## Relay server
 
@@ -51,12 +49,16 @@ An optional relay server helps peers connect when direct UDP is blocked by NAT o
 
 ## Roadmap
 
-- [ ] macOS app with DMG releases
+- [ ] macOS app (private beta)
 - [ ] Per-project transport selection (direct UDP, relay, BitTorrent rendezvous)
 - [ ] End-to-end encrypted shared folders
 - [ ] Project color identities
 - [ ] Self-hostable relay server
 - [ ] Windows version
+
+## Contact
+
+Please use [GitHub Discussions](https://github.com/mmazzilli73/SociaShare/discussions) for questions, ideas, and beta interest. Project website: [https://www.inforoma.it/sociashare/](https://www.inforoma.it/sociashare/) (the future sociashare.com will redirect there).
 
 ## Contributing
 
